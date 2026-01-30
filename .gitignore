@@ -1,0 +1,55 @@
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.orig
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+
+# Build / Dist
+build/
+dist/
+out/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env/
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Environment / local config
+.env
+.env.*
+*.local
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+
+macosvenv/
